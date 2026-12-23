@@ -2,6 +2,7 @@
 @import url('./vendor/bootstrap-icons.css');
 @import url('./vendor/odometer.css');
 @import url('newsletter.css');
+@import url('language-menu.css');
 
 html, body {
     margin: 0;
@@ -279,8 +280,10 @@ section .row {
 
 .released-info.not-found-page .white-box {
     font-size: 12vw;
-    height: 40vw;
-    max-height: 320px;
+    height: auto;
+    max-height: none;
+    min-height: min(40vw, 320px);
+    padding: 1rem;
     text-align: center;
 }
 
@@ -299,7 +302,7 @@ section .row {
 .released-info .btn-primary {
     padding: 0.2rem 0.5rem;
     border-radius: 1rem;
-    margin: 0 0.5rem;
+    margin: 0 0.15rem;
     display: inline-block;
     border-width: 2px !important;
     border-style: solid !important;
@@ -334,7 +337,7 @@ section .row {
 
 .features-section a {
     padding: 10px 25px;
-    width: 175px;
+    min-width: 175px;
     border-radius: 90px;
     font-size: 1rem;
 }
@@ -478,7 +481,7 @@ section .row {
 .about-section .text-center #more-about {
     margin-top: 3rem;
     padding: 10px 25px;
-    width: 175px;
+    min-width: 175px;
     border-radius: 90px;
     font-size: 1rem;
 }

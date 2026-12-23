@@ -1,0 +1,81 @@
+/* Language menu of the main pages (in the header) and of the technology pages (in the corner). */
+.language-menu {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.language-menu summary {
+    color: #fff;
+    cursor: pointer;
+    font-size: 1.15rem;
+    list-style: none;
+    opacity: 0.7;
+    white-space: nowrap;
+}
+
+.language-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.language-menu summary:hover,
+.language-menu[open] summary {
+    opacity: 1;
+}
+
+.language-menu-items {
+    position: absolute;
+    right: 0;
+    z-index: 1100;
+    width: 20rem;
+    max-width: 90vw;
+    max-height: 80vh;
+    overflow-y: auto;
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.25rem;
+    columns: 2;
+    text-align: left;
+}
+
+.language-menu .language-menu-items a {
+    display: block;
+    padding: 0.35rem 0.5rem;
+    color: #212529;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.language-menu .language-menu-items a:hover,
+.language-menu .language-menu-items a[aria-current] {
+    background-color: #f1f3f5;
+}
+
+/* technology pages: no header, the menu mirrors the back arrow in the other corner */
+body > .language-menu {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+body > .language-menu summary {
+    padding: 0.6rem 1rem;
+    background-color: rgba(0, 0, 0, 0.42);
+}
+
+body > .language-menu .language-menu-items {
+    margin: 0.5rem 0.5rem 0 0;
+}
+
+@media (max-width: 575px) {
+    .language-menu summary span {
+        display: none;
+    }
+}
+
+/* Korean has spaces between words: break the lines there, not inside a word */
+:lang(ko) {
+    word-break: keep-all;
+}

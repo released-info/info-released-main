@@ -1,7 +1,8 @@
 $(function () {
 
     var initReadMoreAboutSection = function() {
-        $(".about-section .container-lg").append("<div class='text-center'><i id='hide-about' class='bi bi-arrow-up'></i><span class='btn btn-primary btn-lg' id='more-about'>Read more</span></div>")
+        $(".about-section .container-lg").append("<div class='text-center'><i id='hide-about' class='bi bi-arrow-up'></i><span class='btn btn-primary btn-lg' id='more-about'></span></div>")
+        $("#more-about").text($(".about-section").data("read-more") || "Read more")
         
         $("#more-about").on('click', function() {
             $(this).hide()
