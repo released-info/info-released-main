@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://released.info/sitemap.xml
+Sitemap: https://blog.released.info/sitemap.xml
